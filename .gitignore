@@ -1,0 +1,20 @@
+# кэш python
+__pycache__/
+*.pyc
+
+# виртуальное окружение
+venv/
+.env/
+
+# переменные окружения
+.env
+
+# macOS мусор
+.DS_Store
+
+# логи
+*.log
+
+# IDE
+.vscode/
+.idea/
